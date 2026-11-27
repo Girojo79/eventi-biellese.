@@ -13,23 +13,28 @@ BASE = "https://abbonamentomusei.it/ricerca-mostre/"
 PAGINE = 16
 OGGI = dt.date.today()
 
-RE_DATE = re.compile(r"(\d{2})\.(\d{2})\.(\d{4})\s*-\s*(\d{2})\.(\d{2})\.(\d{4})")
+RE_DATE = re.compile(r"(\d{2})\.(\d{2})\.(\d{4})\s*[-–]?\s*(\d{2})\.(\d{2})\.(\d{4})")
 RE_PROV = re.compile(r"\(([A-Z]{2})\)")
 RE_LINK = re.compile(r'href="(https://abbonamentomusei\.it/mostra/[^"]+)"')
-RE_TITOLO = re.compile(r"(?is)<h[23][^>]*>(.*?)</h[23]>")
 RE_LUOGO = re.compile(
     r'(?is)<a[^>]+href="https://abbonamentomusei\.it/spazio_espositivo/[^"]*"[^>]*>(.*?)</a>'
 )
 
 
 def pulisci(testo):
-    testo = re.sub(r"<[^>]+>", " ", testo or "")
+    testo = re.sub(r"(?is)<(script|style)[^>]*>.*?</\1>", " ", testo or "")
+    testo = re.sub(r"<[^>]+>", " ", testo)
     return re.sub(r"\s+", " ", html.unescape(testo)).strip()
 
 
 def scarica(url):
     richiesta = urllib.request.Request(
-        url, headers={"User-Agent": "Mozilla/5.0 (eventi-biellese)"}
+        url,
+        headers={
+            "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
+                          "(KHTML, like Gecko) Chrome/124.0 Safari/537.36",
+            "Accept-Language": "it-IT,it;q=0.9",
+        },
     )
     with urllib.request.urlopen(richiesta, timeout=20) as risposta:
         return risposta.read().decode("utf-8", errors="ignore")
@@ -37,28 +42,49 @@ def scarica(url):
 
 def leggi_pagina(url):
     pagina = scarica(url)
+    link_unici = []
+    visti = set()
+    for m in RE_LINK.finditer(pagina):
+        if m.group(1) not in visti:
+            visti.add(m.group(1))
+            link_unici.append((m.group(1), m.start()))
+
     mostre = []
-    for blocco in pagina.split("Leggi di più")[:-1]:
-        link = RE_LINK.findall(blocco)
-        titoli = RE_TITOLO.findall(blocco)
-        date = RE_DATE.findall(blocco)
-        prov = RE_PROV.findall(pulisci(blocco))
-        luoghi = RE_LUOGO.findall(blocco)
-        if not (link and titoli and date and prov):
+    for i, (link, pos) in enumerate(link_unici):
+        fine_blocco = link_unici[i + 1][1] if i + 1 < len(link_unici) else len(pagina)
+        blocco = pagina[pos:fine_blocco]
+        testo = pulisci(blocco)
+        date = RE_DATE.search(testo)
+        prov = RE_PROV.search(testo)
+        if not (date and prov):
             continue
-        g1, m1, a1, g2, m2, a2 = (int(x) for x in date[-1])
+        g1, m1, a1, g2, m2, a2 = (int(x) for x in date.groups())
         try:
             inizio, fine = dt.date(a1, m1, g1), dt.date(a2, m2, g2)
         except ValueError:
             continue
+        titolo = ""
+        for t in re.findall(r'(?is)<a[^>]+href="' + re.escape(link) + r'"[^>]*>(.*?)</a>', pagina):
+            candidato = pulisci(t)
+            if candidato and not candidato.lower().startswith("leggi"):
+                titolo = candidato
+                break
+        if not titolo:
+            continue
+        luoghi = RE_LUOGO.findall(blocco)
         mostre.append({
-            "titolo": pulisci(titoli[-1]),
-            "link": link[-1],
-            "luogo": pulisci(luoghi[-1]) if luoghi else "",
-            "provincia": prov[-1],
+            "titolo": titolo,
+            "link": link,
+            "luogo": pulisci(luoghi[0]) if luoghi else "",
+            "provincia": prov.group(1),
             "inizio": inizio,
             "fine": fine,
         })
+
+    if not mostre:
+        print("Diagnosi:", len(pagina), "caratteri ricevuti,", len(link_unici),
+              "link a mostre trovati. Inizio della pagina:")
+        print(pulisci(pagina)[:300])
     return mostre
 
 
