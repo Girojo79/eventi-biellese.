@@ -4,7 +4,7 @@ PRODID:-//eventi-biellese//IT
 X-WR-CALNAME:Eventi Biellese
 BEGIN:VEVENT
 UID:0f2af3c8d3e1750ec6beed15362ebb90@eventi-biellese
-DTSTAMP:20261127T183616Z
+DTSTAMP:20261127T231100Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Un regalo che vale doppio: torna a Torino il Mercatino di Natale della Fondazione FARO
@@ -13,7 +13,7 @@ URL:https://primabiella.it/attualita/un-regalo-che-vale-doppio-torna-a-torino-il
 END:VEVENT
 BEGIN:VEVENT
 UID:54a554dcdf9fcec8ae0dd0d0c1bed65f@eventi-biellese
-DTSTAMP:20261127T183616Z
+DTSTAMP:20261127T231100Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Bagna Cauda Day\, il primo weekend accende i fujot
