@@ -70,6 +70,8 @@ def main():
             if not any(p in testo.lower() for p in PAROLE):
                 continue
             data = trova_data(testo)
+            if not data:
+                continue
             stato[link] = {
                 "titolo": pulisci(e.get("title", "")),
                 "data": data.isoformat() if data else None,
@@ -84,7 +86,7 @@ def main():
         if ev["data"]:
             if dt.date.fromisoformat(ev["data"]) < OGGI - dt.timedelta(days=7):
                 del stato[link]
-        elif dt.date.fromisoformat(ev["visto"]) < OGGI - dt.timedelta(days=14):
+        else:
             del stato[link]
 
     file_stato.write_text(json.dumps(stato, ensure_ascii=False, indent=1), encoding="utf-8")
