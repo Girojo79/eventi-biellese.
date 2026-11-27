@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: aggiorna-eventi
+  cancel-in-progress: false
+
 jobs:
   aggiorna:
     runs-on: ubuntu-latest
@@ -24,4 +28,5 @@ jobs:
           git config user.email "github-actions@users.noreply.github.com"
           git add eventi.json eventi.ics index.html
           git diff --cached --quiet || git commit -m "Aggiorna eventi"
+          git pull --rebase -X theirs
           git push
