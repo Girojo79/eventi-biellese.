@@ -3,3 +3,5 @@ https://laprovinciadibiella.it/feed
 https://www.newsbiella.it/feed
 https://primabiella.it/feed
 https://www.biellese24.it/feed
+https://news.google.com/rss/search?q=eventi+Biella+when:14d&hl=it&gl=IT&ceid=IT:it
+https://news.google.com/rss/search?q=sagra+OR+concerto+OR+mostra+Biella+when:14d&hl=it&gl=IT&ceid=IT:it
