@@ -3,4 +3,4 @@ https://laprovinciadibiella.it/feed
 https://www.newsbiella.it/feed
 https://primabiella.it/feed
 https://www.biellese24.it/feed
-https://abbonamentomusei.it/ricerca-mostre/feed
+https://www.atl.biella.it/eventi#/feed
