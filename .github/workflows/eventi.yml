@@ -22,11 +22,12 @@ jobs:
           python-version: "3.12"
       - run: pip install feedparser
       - run: python eventi.py
+      - run: python mostre.py
       - name: Salva i risultati
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
-          git add eventi.json eventi.ics index.html
+          git add -A
           git diff --cached --quiet || git commit -m "Aggiorna eventi"
           git pull --rebase -X theirs
           git push
