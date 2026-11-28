@@ -8,7 +8,7 @@ import urllib.request
 from pathlib import Path
 
 # Se il primo modello non risponde, prova il successivo
-MODELLI = ["gemini-2.5-flash", "gemini-flash-latest"]
+MODELLI = ["gemini-3.8-flash", "gemini-flash-latest"]
 GIORNI = 10
 OGGI = dt.date.today()
 
@@ -51,7 +51,7 @@ def main():
             print("Modello usato:", modello)
             break
         except urllib.error.HTTPError as errore:
-            print("Errore", errore.code, "con", modello, "-", errore.read().decode()[:400])
+            print("Errore", errore.code, "con", modello, "-", errore.read().decode()[:1500])
         except Exception as errore:
             print("Errore con", modello, errore)
     if not testo:
