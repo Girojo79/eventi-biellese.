@@ -3,6 +3,7 @@ name: Aggiorna eventi
 on:
   schedule:
     - cron: "0 5 * * *"
+    - cron: "0 4 * * 4"
   workflow_dispatch:
 
 permissions:
@@ -21,6 +22,11 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install feedparser
+      - name: Ricerca con AI (giovedì o avvio manuale)
+        if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 4 * * 4'
+        run: python ai_eventi.py
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - run: python eventi.py
       - run: python mostre.py
       - name: Salva i risultati
