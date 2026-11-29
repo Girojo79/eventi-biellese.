@@ -4,7 +4,7 @@ PRODID:-//eventi-biellese//IT
 X-WR-CALNAME:Eventi Biellese
 BEGIN:VEVENT
 UID:0f2af3c8d3e1750ec6beed15362ebb90@eventi-biellese
-DTSTAMP:20261128T081307Z
+DTSTAMP:20261129T054506Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Un regalo che vale doppio: torna a Torino il Mercatino di Natale della Fondazione FARO
@@ -13,7 +13,7 @@ URL:https://primabiella.it/attualita/un-regalo-che-vale-doppio-torna-a-torino-il
 END:VEVENT
 BEGIN:VEVENT
 UID:54a554dcdf9fcec8ae0dd0d0c1bed65f@eventi-biellese
-DTSTAMP:20261128T081307Z
+DTSTAMP:20261129T054506Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Bagna Cauda Day\, il primo weekend accende i fujot
@@ -22,11 +22,20 @@ URL:https://primabiella.it/attualita/bagna-cauda-day-il-primo-weekend-accende-i-
 END:VEVENT
 BEGIN:VEVENT
 UID:46379a3abc73a6efda438da3fe1404e5@eventi-biellese
-DTSTAMP:20261128T081307Z
+DTSTAMP:20261129T054506Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:Sagre\, fiere ed eventi in Piemonte nel weekend del 28-29 novembre 2026 - Gite Fuori Porta in Piemonte
 DESCRIPTION:https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0dqd0pJSGNFTU5ZX2R2V19faEJNZ3Z0dWpDNU5lV1pPemV5UUhwaFRzaUdZekw3NFF2VzVIU29yX1VRN2w5U2ZERHBUakI4SnVaZk83MjdvWmhxYXFtaEh1R2dxYi1KbmR5S0d0MUZxTndIVFJLemQ0NHJXT1hPanlXS1ZWUWRaS1pseGhqQ3E2bmpBR3h1M2UyUnpTN3VILUo0Q3U0aWRUWDZsTVVz?oc=5 (fonte: "eventi Biella when:14d" - Google News)
 URL:https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0dqd0pJSGNFTU5ZX2R2V19faEJNZ3Z0dWpDNU5lV1pPemV5UUhwaFRzaUdZekw3NFF2VzVIU29yX1VRN2w5U2ZERHBUakI4SnVaZk83MjdvWmhxYXFtaEh1R2dxYi1KbmR5S0d0MUZxTndIVFJLemQ0NHJXT1hPanlXS1ZWUWRaS1pseGhqQ3E2bmpBR3h1M2UyUnpTN3VILUo0Q3U0aWRUWDZsTVVz?oc=5
+END:VEVENT
+BEGIN:VEVENT
+UID:0068921488cf2e085be9360b76c0a496@eventi-biellese
+DTSTAMP:20261129T054506Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:A Biella una serata dedicata a Umberto Bossi
+DESCRIPTION:https://laprovinciadibiella.it/politica/a-biella-una-serata-dedicata-a-umberto-bossi/ (fonte: La Provincia di Biella)
+URL:https://laprovinciadibiella.it/politica/a-biella-una-serata-dedicata-a-umberto-bossi/
 END:VEVENT
 END:VCALENDAR
