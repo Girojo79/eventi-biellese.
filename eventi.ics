@@ -3,8 +3,17 @@ VERSION:2.0
 PRODID:-//eventi-biellese//IT
 X-WR-CALNAME:Eventi Biellese
 BEGIN:VEVENT
+UID:045d2dcd21efb0ef85d0283b39cb73c7@eventi-biellese
+DTSTAMP:20261201T070228Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:Alla Biblioteca Umberto Eco due appuntamenti dedicati ai più piccoli per le festività natalizie
+DESCRIPTION:https://laprovinciadibiella.it/piemonte/alla-biblioteca-umberto-eco-due-appuntamenti-dedicati-ai-piu-piccoli-per-le-festivita-natalizie/ (fonte: La Provincia di Biella)
+URL:https://laprovinciadibiella.it/piemonte/alla-biblioteca-umberto-eco-due-appuntamenti-dedicati-ai-piu-piccoli-per-le-festivita-natalizie/
+END:VEVENT
+BEGIN:VEVENT
 UID:0068921488cf2e085be9360b76c0a496@eventi-biellese
-DTSTAMP:20261130T055712Z
+DTSTAMP:20261201T070228Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:A Biella una serata dedicata a Umberto Bossi
