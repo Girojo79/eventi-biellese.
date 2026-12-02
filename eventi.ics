@@ -3,8 +3,17 @@ VERSION:2.0
 PRODID:-//eventi-biellese//IT
 X-WR-CALNAME:Eventi Biellese
 BEGIN:VEVENT
+UID:157adc5391b46f071a2fdd038c0a6957@eventi-biellese
+DTSTAMP:20261202T070004Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Biella\, Vibrant Cello in concerto al Circolo Sociale il 3 dicembre - Eventi e News
+DESCRIPTION:https://news.google.com/rss/articles/CBMikwFBVV95cUxQa1JMTWVueVB4QXN2TDFxT2dEcGlEU1pUY2NFUWVWZ2RHSFM5bXpla2RRMGJsbUNSSzI4S3d5Tnc1VzZQNnJCd29qSFEyUFB0V09Yekxnc2laY0RUd0FQT3YwaXBhWkVpTmEyc296bGwzQ2VqcmJIcHdMTlBqNkk1TFVoSFlJcnU1VzBEaURNY00xQjQ?oc=5 (fonte: "eventi Biella when:14d" - Google News)
+URL:https://news.google.com/rss/articles/CBMikwFBVV95cUxQa1JMTWVueVB4QXN2TDFxT2dEcGlEU1pUY2NFUWVWZ2RHSFM5bXpla2RRMGJsbUNSSzI4S3d5Tnc1VzZQNnJCd29qSFEyUFB0V09Yekxnc2laY0RUd0FQT3YwaXBhWkVpTmEyc296bGwzQ2VqcmJIcHdMTlBqNkk1TFVoSFlJcnU1VzBEaURNY00xQjQ?oc=5
+END:VEVENT
+BEGIN:VEVENT
 UID:045d2dcd21efb0ef85d0283b39cb73c7@eventi-biellese
-DTSTAMP:20261201T070228Z
+DTSTAMP:20261202T070004Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Alla Biblioteca Umberto Eco due appuntamenti dedicati ai più piccoli per le festività natalizie
@@ -12,8 +21,17 @@ DESCRIPTION:https://laprovinciadibiella.it/piemonte/alla-biblioteca-umberto-eco-
 URL:https://laprovinciadibiella.it/piemonte/alla-biblioteca-umberto-eco-due-appuntamenti-dedicati-ai-piu-piccoli-per-le-festivita-natalizie/
 END:VEVENT
 BEGIN:VEVENT
+UID:363fdbc699b8c00f39564e2398a19543@eventi-biellese
+DTSTAMP:20261202T070004Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Spettacolo benefico della Carovana al teatro di Cossato
+DESCRIPTION:https://laprovinciadibiella.it/attualita/spettacolo-benefico-della-carovana-al-teatro-di-cossato/ (fonte: La Provincia di Biella)
+URL:https://laprovinciadibiella.it/attualita/spettacolo-benefico-della-carovana-al-teatro-di-cossato/
+END:VEVENT
+BEGIN:VEVENT
 UID:0068921488cf2e085be9360b76c0a496@eventi-biellese
-DTSTAMP:20261201T070228Z
+DTSTAMP:20261202T070004Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:A Biella una serata dedicata a Umberto Bossi
