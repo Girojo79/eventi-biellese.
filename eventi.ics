@@ -4,7 +4,7 @@ PRODID:-//eventi-biellese//IT
 X-WR-CALNAME:Eventi Biellese
 BEGIN:VEVENT
 UID:157adc5391b46f071a2fdd038c0a6957@eventi-biellese
-DTSTAMP:20261203T060655Z
+DTSTAMP:20261203T071254Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Biella\, Vibrant Cello in concerto al Circolo Sociale il 3 dicembre - Eventi e News
@@ -13,7 +13,7 @@ URL:https://news.google.com/rss/articles/CBMikwFBVV95cUxQa1JMTWVueVB4QXN2TDFxT2d
 END:VEVENT
 BEGIN:VEVENT
 UID:9c29756eaae55dce273e9c033657b694@eventi-biellese
-DTSTAMP:20261203T060655Z
+DTSTAMP:20261203T071254Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
 SUMMARY:Biella\, Vibrant Cello in concerto al Circolo Sociale il 3 dicembre - Newsbiella.it
@@ -22,7 +22,7 @@ URL:https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMldTa0JVU2oxb2lka2wzRF8
 END:VEVENT
 BEGIN:VEVENT
 UID:045d2dcd21efb0ef85d0283b39cb73c7@eventi-biellese
-DTSTAMP:20261203T060655Z
+DTSTAMP:20261203T071254Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Alla Biblioteca Umberto Eco due appuntamenti dedicati ai più piccoli per le festività natalizie
@@ -31,7 +31,7 @@ URL:https://laprovinciadibiella.it/piemonte/alla-biblioteca-umberto-eco-due-appu
 END:VEVENT
 BEGIN:VEVENT
 UID:363fdbc699b8c00f39564e2398a19543@eventi-biellese
-DTSTAMP:20261203T060655Z
+DTSTAMP:20261203T071254Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Spettacolo benefico della Carovana al teatro di Cossato
@@ -40,11 +40,20 @@ URL:https://laprovinciadibiella.it/attualita/spettacolo-benefico-della-carovana-
 END:VEVENT
 BEGIN:VEVENT
 UID:0068921488cf2e085be9360b76c0a496@eventi-biellese
-DTSTAMP:20261203T060655Z
+DTSTAMP:20261203T071254Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:A Biella una serata dedicata a Umberto Bossi
 DESCRIPTION:https://laprovinciadibiella.it/politica/a-biella-una-serata-dedicata-a-umberto-bossi/ (fonte: La Provincia di Biella)
 URL:https://laprovinciadibiella.it/politica/a-biella-una-serata-dedicata-a-umberto-bossi/
+END:VEVENT
+BEGIN:VEVENT
+UID:7dc0ec987a4ca7cd3c9c1a9b675f43ff@eventi-biellese
+DTSTAMP:20261203T071254Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271109
+SUMMARY:Tante cose da fare a Biella nel we del 4\, 5 e 6 e il 7 e l'8 novembre - Eventi e News
+DESCRIPTION:https://news.google.com/rss/articles/CBMilgFBVV95cUxPRFYxV1k3clc2dWUxYmFlcUlKVmFtNDRzd1lyNGtqSXlQQ0d5dXBlRjY5a3g2Mm5RcDZRcVZXcGt5TUdaN2Y4QjVMYUJLbTdrTmFBVWVTdGNRMHN2aWptN0ZPNlFEODU0WlFmeERKYm9wdWhQS0p3bzNOT015RjdseklaWUlLWDJGczFXS1ZOVEdocWdsblE?oc=5 (fonte: "eventi Biella when:14d" - Google News)
+URL:https://news.google.com/rss/articles/CBMilgFBVV95cUxPRFYxV1k3clc2dWUxYmFlcUlKVmFtNDRzd1lyNGtqSXlQQ0d5dXBlRjY5a3g2Mm5RcDZRcVZXcGt5TUdaN2Y4QjVMYUJLbTdrTmFBVWVTdGNRMHN2aWptN0ZPNlFEODU0WlFmeERKYm9wdWhQS0p3bzNOT015RjdseklaWUlLWDJGczFXS1ZOVEdocWdsblE?oc=5
 END:VEVENT
 END:VCALENDAR
