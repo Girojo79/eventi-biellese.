@@ -3,26 +3,17 @@ VERSION:2.0
 PRODID:-//eventi-biellese//IT
 X-WR-CALNAME:Eventi Biellese
 BEGIN:VEVENT
-UID:157adc5391b46f071a2fdd038c0a6957@eventi-biellese
-DTSTAMP:20261203T071254Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Biella\, Vibrant Cello in concerto al Circolo Sociale il 3 dicembre - Eventi e News
-DESCRIPTION:https://news.google.com/rss/articles/CBMikwFBVV95cUxQa1JMTWVueVB4QXN2TDFxT2dEcGlEU1pUY2NFUWVWZ2RHSFM5bXpla2RRMGJsbUNSSzI4S3d5Tnc1VzZQNnJCd29qSFEyUFB0V09Yekxnc2laY0RUd0FQT3YwaXBhWkVpTmEyc296bGwzQ2VqcmJIcHdMTlBqNkk1TFVoSFlJcnU1VzBEaURNY00xQjQ?oc=5 (fonte: "eventi Biella when:14d" - Google News)
-URL:https://news.google.com/rss/articles/CBMikwFBVV95cUxQa1JMTWVueVB4QXN2TDFxT2dEcGlEU1pUY2NFUWVWZ2RHSFM5bXpla2RRMGJsbUNSSzI4S3d5Tnc1VzZQNnJCd29qSFEyUFB0V09Yekxnc2laY0RUd0FQT3YwaXBhWkVpTmEyc296bGwzQ2VqcmJIcHdMTlBqNkk1TFVoSFlJcnU1VzBEaURNY00xQjQ?oc=5
-END:VEVENT
-BEGIN:VEVENT
-UID:9c29756eaae55dce273e9c033657b694@eventi-biellese
-DTSTAMP:20261203T071254Z
-DTSTART;VALUE=DATE:20261203
-DTEND;VALUE=DATE:20261204
-SUMMARY:Biella\, Vibrant Cello in concerto al Circolo Sociale il 3 dicembre - Newsbiella.it
-DESCRIPTION:https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMldTa0JVU2oxb2lka2wzRF8taXhodnVsS2V6QkhzaXFxSW1keXN6aEJ4Q0F5SVNrZFE3UFNxLThaekhmTFFSX1NfN0UwY0pwRzNRZnA5eEp6SnpoaFFhcWxuM2lxZFpKd2NLbjlMWjNVWDJNcUZrQ01PcnpPMWxqUktYUm9neUJEZ1Q4eExRYnZ6U0Z2SDgyVEFmYjdKSDN5UnZ2MHV5VmZoSjhiank3X1dsNDBMUWRRQng4dXNwNnhXbkdxd1V5Y3NhMW5QeEFwSVFldS1iVVk4MjDSAdsBQVVfeXFMTjJXU2tCVVNqMW9pZGtsM0RfLWl4aHZ1bEtlekJIc2lxcUltZHlzemhCeENBeUlTa2RRN1BTcS04WnpIZkxRUl9TXzdFMGNKcEczUWZwOXhKekp6aGhRYXFsbjNpcWRaSndjS245TFozVVgyTXFGa0NNT3J6TzFsalJLWFJvZ3lCRGdUOHhMUWJ2elNGdkg4MlRBZmI3SkgzeVJ2djB1eVZmaEo4Ymp5N19XbDQwTFFkUUJ4OHVzcDZ4V25HcXdVeWNzYTFuUHhBcElRZXUtYlVZODIw?oc=5 (fonte: "sagra OR concerto OR mostra Biella when:14d" - Google News)
-URL:https://news.google.com/rss/articles/CBMi2wFBVV95cUxOMldTa0JVU2oxb2lka2wzRF8taXhodnVsS2V6QkhzaXFxSW1keXN6aEJ4Q0F5SVNrZFE3UFNxLThaekhmTFFSX1NfN0UwY0pwRzNRZnA5eEp6SnpoaFFhcWxuM2lxZFpKd2NLbjlMWjNVWDJNcUZrQ01PcnpPMWxqUktYUm9neUJEZ1Q4eExRYnZ6U0Z2SDgyVEFmYjdKSDN5UnZ2MHV5VmZoSjhiank3X1dsNDBMUWRRQng4dXNwNnhXbkdxd1V5Y3NhMW5QeEFwSVFldS1iVVk4MjDSAdsBQVVfeXFMTjJXU2tCVVNqMW9pZGtsM0RfLWl4aHZ1bEtlekJIc2lxcUltZHlzemhCeENBeUlTa2RRN1BTcS04WnpIZkxRUl9TXzdFMGNKcEczUWZwOXhKekp6aGhRYXFsbjNpcWRaSndjS245TFozVVgyTXFGa0NNT3J6TzFsalJLWFJvZ3lCRGdUOHhMUWJ2elNGdkg4MlRBZmI3SkgzeVJ2djB1eVZmaEo4Ymp5N19XbDQwTFFkUUJ4OHVzcDZ4V25HcXdVeWNzYTFuUHhBcElRZXUtYlVZODIw?oc=5
+UID:8c5222d0e98ebaf4a9cf297f8f0126ad@eventi-biellese
+DTSTAMP:20261204T054936Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Biella: torna la magia del Presepe Meccanico di Fratel Amilcare\, dal 4 dicembre 2026 - Eventi Valsesia e Alto Piemonte
+DESCRIPTION:https://news.google.com/rss/articles/CBMijgFBVV95cUxOU3pscDlGaXFWX193R19LXzMzM0RNeHFIWVVMV2dwNkJXcF91UWhlOWJrNzZVa1lvTWpXUm5FdG9kWUZyZ3laX0VKUlgwSzF1NGxCWVhaamdOSFhHVV9GUml5UU9nUDFqS0JwenFuTGdPWVRFU3prX19xWF9Ubk5nMlB1dElRTkRidVFfTmFB?oc=5 (fonte: "eventi Biella when:14d" - Google News)
+URL:https://news.google.com/rss/articles/CBMijgFBVV95cUxOU3pscDlGaXFWX193R19LXzMzM0RNeHFIWVVMV2dwNkJXcF91UWhlOWJrNzZVa1lvTWpXUm5FdG9kWUZyZ3laX0VKUlgwSzF1NGxCWVhaamdOSFhHVV9GUml5UU9nUDFqS0JwenFuTGdPWVRFU3prX19xWF9Ubk5nMlB1dElRTkRidVFfTmFB?oc=5
 END:VEVENT
 BEGIN:VEVENT
 UID:045d2dcd21efb0ef85d0283b39cb73c7@eventi-biellese
-DTSTAMP:20261203T071254Z
+DTSTAMP:20261204T054936Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Alla Biblioteca Umberto Eco due appuntamenti dedicati ai più piccoli per le festività natalizie
@@ -31,7 +22,7 @@ URL:https://laprovinciadibiella.it/piemonte/alla-biblioteca-umberto-eco-due-appu
 END:VEVENT
 BEGIN:VEVENT
 UID:363fdbc699b8c00f39564e2398a19543@eventi-biellese
-DTSTAMP:20261203T071254Z
+DTSTAMP:20261204T054936Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Spettacolo benefico della Carovana al teatro di Cossato
@@ -39,8 +30,26 @@ DESCRIPTION:https://laprovinciadibiella.it/attualita/spettacolo-benefico-della-c
 URL:https://laprovinciadibiella.it/attualita/spettacolo-benefico-della-carovana-al-teatro-di-cossato/
 END:VEVENT
 BEGIN:VEVENT
+UID:eb2f7ee06e871ec20db965c510e444e6@eventi-biellese
+DTSTAMP:20261204T054936Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Il cuore di Chiavazza batte per la solidarietà: tre spettacoli in memoria di Luigino Neggia
+DESCRIPTION:https://laprovinciadibiella.it/eventi-e-cultura/il-cuore-di-chiavazza-batte-per-la-solidarieta-tre-spettacoli-in-memoria-di-luigino-neggia/ (fonte: La Provincia di Biella)
+URL:https://laprovinciadibiella.it/eventi-e-cultura/il-cuore-di-chiavazza-batte-per-la-solidarieta-tre-spettacoli-in-memoria-di-luigino-neggia/
+END:VEVENT
+BEGIN:VEVENT
+UID:df4490bad71ec30fa911c2d199d8a373@eventi-biellese
+DTSTAMP:20261204T054936Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Sordevolo nel Biellese\, record di presenze al “Mercatino degli Angeli” 2026: 6\, 8 e 13 dicembre i prossimi appuntamenti FOTO - TargatoCN
+DESCRIPTION:https://news.google.com/rss/articles/CBMigwJBVV95cUxQM1B4WnRBa2FvWUN6NWI3UWxIY3V3VDF5WU5nTEpWS1ZfYmlHNEQzaGNVMzZDcWd1UHhqWXJDRV93ZnJSc0VXV3FpVC1hcU1OQ2o4QlVtNjJsUkF1eS1ua3ZweVBoLWZFQUxwY0tJWEpaRDFzUTBWSldfWmltZjZzdVVTMUxZTUlGUmRSdUotcEw3dmFoMnluX2UxTUxienpoc21NQUFCbmZfOFA2THFac3hWRWg1c3ZiQmFkTkVqbVp3anBaVU0yZ0pKTkFPLTg1V04wTkRTRFU2XzM1cXRTSjB4MThBb3dnNEwzTWJ4RjdhMk5hSVFDMXl3bFRZeVJBZUgw?oc=5 (fonte: "eventi Biella when:14d" - Google News)
+URL:https://news.google.com/rss/articles/CBMigwJBVV95cUxQM1B4WnRBa2FvWUN6NWI3UWxIY3V3VDF5WU5nTEpWS1ZfYmlHNEQzaGNVMzZDcWd1UHhqWXJDRV93ZnJSc0VXV3FpVC1hcU1OQ2o4QlVtNjJsUkF1eS1ua3ZweVBoLWZFQUxwY0tJWEpaRDFzUTBWSldfWmltZjZzdVVTMUxZTUlGUmRSdUotcEw3dmFoMnluX2UxTUxienpoc21NQUFCbmZfOFA2THFac3hWRWg1c3ZiQmFkTkVqbVp3anBaVU0yZ0pKTkFPLTg1V04wTkRTRFU2XzM1cXRTSjB4MThBb3dnNEwzTWJ4RjdhMk5hSVFDMXl3bFRZeVJBZUgw?oc=5
+END:VEVENT
+BEGIN:VEVENT
 UID:0068921488cf2e085be9360b76c0a496@eventi-biellese
-DTSTAMP:20261203T071254Z
+DTSTAMP:20261204T054936Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:A Biella una serata dedicata a Umberto Bossi
@@ -49,7 +58,7 @@ URL:https://laprovinciadibiella.it/politica/a-biella-una-serata-dedicata-a-umber
 END:VEVENT
 BEGIN:VEVENT
 UID:7dc0ec987a4ca7cd3c9c1a9b675f43ff@eventi-biellese
-DTSTAMP:20261203T071254Z
+DTSTAMP:20261204T054936Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271109
 SUMMARY:Tante cose da fare a Biella nel we del 4\, 5 e 6 e il 7 e l'8 novembre - Eventi e News
