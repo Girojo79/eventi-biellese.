@@ -3,17 +3,8 @@ VERSION:2.0
 PRODID:-//eventi-biellese//IT
 X-WR-CALNAME:Eventi Biellese
 BEGIN:VEVENT
-UID:5371ecfc55b9ddc1cc9cef78aaa7b95c@eventi-biellese
-DTSTAMP:20261206T054638Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:Sagre e Mercatini di Natale a Torino e in Piemonte: gli eventi del 5 e 6 Dicembre 2026 - Guida Torino
-DESCRIPTION:https://news.google.com/rss/articles/CBMiowFBVV95cUxQNkRkQXhnMzMyS25CWG5hbmpmNG5Pd0hGUnVHQnlYWUFtSzdwQ0lYWTdDdXNkRm9ZdVRCd2ZwdkkzaTZUTWdWUklYQTBUMS1Dd0otVkd6TG1qdnduYXF1SlpnTXpMWWdQNFBxUG52OHplMHN6eFlhNGQyclg1QmlTY1dhbU85QVVOeVdJRnNWSTVXSFNYUlZjMmhHR0JnS2gwaDdR?oc=5 (fonte: "eventi Biella when:14d" - Google News)
-URL:https://news.google.com/rss/articles/CBMiowFBVV95cUxQNkRkQXhnMzMyS25CWG5hbmpmNG5Pd0hGUnVHQnlYWUFtSzdwQ0lYWTdDdXNkRm9ZdVRCd2ZwdkkzaTZUTWdWUklYQTBUMS1Dd0otVkd6TG1qdnduYXF1SlpnTXpMWWdQNFBxUG52OHplMHN6eFlhNGQyclg1QmlTY1dhbU85QVVOeVdJRnNWSTVXSFNYUlZjMmhHR0JnS2gwaDdR?oc=5
-END:VEVENT
-BEGIN:VEVENT
 UID:2e1728789857f49c33388681851ee7eb@eventi-biellese
-DTSTAMP:20261206T054638Z
+DTSTAMP:20261207T055650Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Un sabato con tantissime cose da fare
@@ -22,7 +13,7 @@ URL:https://laprovinciadibiella.it/attualita/un-sabato-con-tantissime-cose-da-fa
 END:VEVENT
 BEGIN:VEVENT
 UID:0f8c22ad2850abdab2f99c9c43e88108@eventi-biellese
-DTSTAMP:20261206T054638Z
+DTSTAMP:20261207T055650Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:Tante cose da fare a Biella nel we del 5 e 6 e il 7 e l'8 dicembre - Eventi e News
@@ -30,8 +21,35 @@ DESCRIPTION:https://news.google.com/rss/articles/CBMikwFBVV95cUxOd1BsQTRmNGd2bmd
 URL:https://news.google.com/rss/articles/CBMikwFBVV95cUxOd1BsQTRmNGd2bmdKUGt3WU16ZTR4b0tTaTdJWjdtaVdtY2MzcUNRTlNEVU81VUVCQndDSndPX3lKWXRmaDRtbzViMVVfbXNoeVZmdmJHNDlrbzdJVXBTeEpUM1g0WGVMWWhtMWtoS3NTMTdIck9YTFlXY0RxYnh2UEYzTkw4VE5Pa0RMOWl5X2lfMUE?oc=5
 END:VEVENT
 BEGIN:VEVENT
+UID:837eac89d2f765af31d26a76f3eaf83f@eventi-biellese
+DTSTAMP:20261207T055650Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Cosa fare nel ponte dell’Immacolata in Valsesia e Alto Piemonte dal 4 all’8 dicembre 2026 - Eventi Valsesia e Alto Piemonte
+DESCRIPTION:https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbHd6eHFwOEFtZjJkLXJnc3hEazBGMFV5VG5GMDE5UUp3V1lsUHBWckJaNEh3VkktcjVZbHR2MzhBNkxFTHQzVlk1ZzgwNkFlQTVMVDJkRWZJcFJ3S2RpYmVzU252RER5Y0RnT2VVUVYzTnpLLW5iZEtVZmpBaHBFczFVbkZ2TmpNSGUtNnlNMVFFTnpOMHFhcHFsakxEcDVwdnlINV9sTE1YelFmdEYtQVplb2N3MERjRklaVzJxRFhxd3dwNHAxTzViZVdRZnpvTHpVSEl3?oc=5 (fonte: "eventi Biella when:14d" - Google News)
+URL:https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbHd6eHFwOEFtZjJkLXJnc3hEazBGMFV5VG5GMDE5UUp3V1lsUHBWckJaNEh3VkktcjVZbHR2MzhBNkxFTHQzVlk1ZzgwNkFlQTVMVDJkRWZJcFJ3S2RpYmVzU252RER5Y0RnT2VVUVYzTnpLLW5iZEtVZmpBaHBFczFVbkZ2TmpNSGUtNnlNMVFFTnpOMHFhcHFsakxEcDVwdnlINV9sTE1YelFmdEYtQVplb2N3MERjRklaVzJxRFhxd3dwNHAxTzViZVdRZnpvTHpVSEl3?oc=5
+END:VEVENT
+BEGIN:VEVENT
+UID:3f00b28a9863212441dc6f7f3db31cc5@eventi-biellese
+DTSTAMP:20261207T055650Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Concerto dell'Immacolata a Biella\, appuntamento l'8 dicembre a San Filippo - Newsbiella.it
+DESCRIPTION:https://news.google.com/rss/articles/CBMi8AFBVV95cUxPR0ZhcS05ZGtaNFpOZlVUVEZUb2cxbnJ5cldTUllRT3dvX0NOX0VieUZnUHBValUxVEVMdlR2WE9jdnZtcDdxUnk4OE9EYlNsRGJ5UGV4NmpRcHc2MkFLZHFBcXRUUjN5YWdJRDZKOTRpakVkZm45Z3ZCNm9XQnpid25WS2d3ZER1N0VRaXlpS1BOTk1XaFo1ZGktTjROVjV3UktlUHpkekxwc2RQR0NPWDd3WFBFVS1BNlEzQkRGRWN0ZVRhWFg0VVZVMG1OdUY0aVZLYy1LekhmQ1dQb3VILTMzUWhPTmlWNjVINU95bWvSAeMBQVVfeXFMT3Q1SVZVUTJTV1RMLVBhMWs1eDFqNENBd3lqSklTZUpTU2k2Vy1WZzVwX0NqVkY2ZUJfbnpBNEh6clFhRVlKalE0ckJkVV9GSEFhNlk2SlBqb0FIYkkyWGIyMEtZeWZkd0tWWlkyQXhZLTlrcDllMU9uZmpZVXU2UTFxT0gzQ3BwckM5MklzNTdyYVBDdEVoVGY4Z3VVUjdjRVA0a3lqeU5ZOXBDRUgyQzNvUFdjQ1BEeHRSWDNRSFlGdHYwcVlBc2hEY0pCdDNwZFdKSVhtNjJUUU0yYWkxODdKaHc?oc=5 (fonte: "sagra OR concerto OR mostra Biella when:14d" - Google News)
+URL:https://news.google.com/rss/articles/CBMi8AFBVV95cUxPR0ZhcS05ZGtaNFpOZlVUVEZUb2cxbnJ5cldTUllRT3dvX0NOX0VieUZnUHBValUxVEVMdlR2WE9jdnZtcDdxUnk4OE9EYlNsRGJ5UGV4NmpRcHc2MkFLZHFBcXRUUjN5YWdJRDZKOTRpakVkZm45Z3ZCNm9XQnpid25WS2d3ZER1N0VRaXlpS1BOTk1XaFo1ZGktTjROVjV3UktlUHpkekxwc2RQR0NPWDd3WFBFVS1BNlEzQkRGRWN0ZVRhWFg0VVZVMG1OdUY0aVZLYy1LekhmQ1dQb3VILTMzUWhPTmlWNjVINU95bWvSAeMBQVVfeXFMT3Q1SVZVUTJTV1RMLVBhMWs1eDFqNENBd3lqSklTZUpTU2k2Vy1WZzVwX0NqVkY2ZUJfbnpBNEh6clFhRVlKalE0ckJkVV9GSEFhNlk2SlBqb0FIYkkyWGIyMEtZeWZkd0tWWlkyQXhZLTlrcDllMU9uZmpZVXU2UTFxT0gzQ3BwckM5MklzNTdyYVBDdEVoVGY4Z3VVUjdjRVA0a3lqeU5ZOXBDRUgyQzNvUFdjQ1BEeHRSWDNRSFlGdHYwcVlBc2hEY0pCdDNwZFdKSVhtNjJUUU0yYWkxODdKaHc?oc=5
+END:VEVENT
+BEGIN:VEVENT
+UID:93900b6969f11efc6b14c36db247fdda@eventi-biellese
+DTSTAMP:20261207T055650Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Concerto dell'Immacolata a Biella\, appuntamento l'8 dicembre a San Filippo - Eventi e News
+DESCRIPTION:https://news.google.com/rss/articles/CBMimwFBVV95cUxQZEo0WnJGZmZhcWZNWkkwaE1YTjR0cnQ1UTRzSURISVJGZVhIOHdRUG9Na3Q2bTJNZVpaV2VleVkwY2tDYlV6c3Q1bFZwT1BIaGR6QTNGdWdVZ1BRdkQzTUVCSkl0LVhiNEpSeURUMERmME5feVVnMUZMRFZIejV6VWY0akplWjhFSXZUMFBSRm5rc1A0dDZtRkJRQQ?oc=5 (fonte: "sagra OR concerto OR mostra Biella when:14d" - Google News)
+URL:https://news.google.com/rss/articles/CBMimwFBVV95cUxQZEo0WnJGZmZhcWZNWkkwaE1YTjR0cnQ1UTRzSURISVJGZVhIOHdRUG9Na3Q2bTJNZVpaV2VleVkwY2tDYlV6c3Q1bFZwT1BIaGR6QTNGdWdVZ1BRdkQzTUVCSkl0LVhiNEpSeURUMERmME5feVVnMUZMRFZIejV6VWY0akplWjhFSXZUMFBSRm5rc1A0dDZtRkJRQQ?oc=5
+END:VEVENT
+BEGIN:VEVENT
 UID:045d2dcd21efb0ef85d0283b39cb73c7@eventi-biellese
-DTSTAMP:20261206T054638Z
+DTSTAMP:20261207T055650Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Alla Biblioteca Umberto Eco due appuntamenti dedicati ai più piccoli per le festività natalizie
@@ -40,7 +58,7 @@ URL:https://laprovinciadibiella.it/piemonte/alla-biblioteca-umberto-eco-due-appu
 END:VEVENT
 BEGIN:VEVENT
 UID:3ee53270cc9610f95b9424ae0e778920@eventi-biellese
-DTSTAMP:20261206T054638Z
+DTSTAMP:20261207T055650Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Città Studi Biella è pronta a ospitare il Concerto di Natale
@@ -49,7 +67,7 @@ URL:https://laprovinciadibiella.it/attualita/citta-studi-biella-e-pronta-a-ospit
 END:VEVENT
 BEGIN:VEVENT
 UID:b05182ea5385dae4e29f93259a6e4c6a@eventi-biellese
-DTSTAMP:20261206T054638Z
+DTSTAMP:20261207T055650Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:“CON IL CUORE CHE BATTE PER CHIAVAZZA”: Nel centro di Biella\, al Teatro Parrocchiale venerdì 11 dicembre\, sabato 12 e domenica 13 tre eventi teatrali in memoria di Luigino Neggia - SMS News Quotidiano
@@ -58,7 +76,7 @@ URL:https://news.google.com/rss/articles/CBMiwAJBVV95cUxPSkpaX21fd2VuYjFsaXc0UG5
 END:VEVENT
 BEGIN:VEVENT
 UID:363fdbc699b8c00f39564e2398a19543@eventi-biellese
-DTSTAMP:20261206T054638Z
+DTSTAMP:20261207T055650Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Spettacolo benefico della Carovana al teatro di Cossato
@@ -67,7 +85,7 @@ URL:https://laprovinciadibiella.it/attualita/spettacolo-benefico-della-carovana-
 END:VEVENT
 BEGIN:VEVENT
 UID:eb2f7ee06e871ec20db965c510e444e6@eventi-biellese
-DTSTAMP:20261206T054638Z
+DTSTAMP:20261207T055650Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Il cuore di Chiavazza batte per la solidarietà: tre spettacoli in memoria di Luigino Neggia
@@ -76,7 +94,7 @@ URL:https://laprovinciadibiella.it/eventi-e-cultura/il-cuore-di-chiavazza-batte-
 END:VEVENT
 BEGIN:VEVENT
 UID:df4490bad71ec30fa911c2d199d8a373@eventi-biellese
-DTSTAMP:20261206T054638Z
+DTSTAMP:20261207T055650Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Sordevolo nel Biellese\, record di presenze al “Mercatino degli Angeli” 2026: 6\, 8 e 13 dicembre i prossimi appuntamenti FOTO - TargatoCN
@@ -85,7 +103,7 @@ URL:https://news.google.com/rss/articles/CBMigwJBVV95cUxQM1B4WnRBa2FvWUN6NWI3UWx
 END:VEVENT
 BEGIN:VEVENT
 UID:10003aa9ee161432cc983f85c33a87da@eventi-biellese
-DTSTAMP:20261206T054638Z
+DTSTAMP:20261207T055650Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Sordevolo nel Biellese \, record di presenze al “Mercatino degli Angeli” 2026: 6\, 8 e 13 dicembre i prossimi appuntamenti FOTO - Ossola - News
@@ -94,7 +112,7 @@ URL:https://news.google.com/rss/articles/CBMi-wFBVV95cUxNWmZtT2NwRzFiOUd6WnNYUWV
 END:VEVENT
 BEGIN:VEVENT
 UID:be51974a93532af8ea082e9ae8f7bb96@eventi-biellese
-DTSTAMP:20261206T054638Z
+DTSTAMP:20261207T055650Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Ponderano\, torna il torneo di scacchi: il 13 dicembre il 2° Winter Blitz al Salone Polivalente - Newsbiella.it
@@ -103,7 +121,7 @@ URL:https://news.google.com/rss/articles/CBMihgJBVV95cUxPbjl3MmR0QktMSzUwd0llb2F
 END:VEVENT
 BEGIN:VEVENT
 UID:29199a9b194c3c2db95794bbe1218ad3@eventi-biellese
-DTSTAMP:20261206T054638Z
+DTSTAMP:20261207T055650Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Il Mercatino degli Angeli conquista tutti
@@ -112,7 +130,7 @@ URL:https://laprovinciadibiella.it/attualita/il-mercatino-degli-angeli-conquista
 END:VEVENT
 BEGIN:VEVENT
 UID:0068921488cf2e085be9360b76c0a496@eventi-biellese
-DTSTAMP:20261206T054638Z
+DTSTAMP:20261207T055650Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:A Biella una serata dedicata a Umberto Bossi
@@ -121,7 +139,7 @@ URL:https://laprovinciadibiella.it/politica/a-biella-una-serata-dedicata-a-umber
 END:VEVENT
 BEGIN:VEVENT
 UID:7dc0ec987a4ca7cd3c9c1a9b675f43ff@eventi-biellese
-DTSTAMP:20261206T054638Z
+DTSTAMP:20261207T055650Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271109
 SUMMARY:Tante cose da fare a Biella nel we del 4\, 5 e 6 e il 7 e l'8 novembre - Eventi e News
