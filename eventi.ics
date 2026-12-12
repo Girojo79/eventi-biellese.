@@ -3,35 +3,8 @@ VERSION:2.0
 PRODID:-//eventi-biellese//IT
 X-WR-CALNAME:Eventi Biellese
 BEGIN:VEVENT
-UID:045d2dcd21efb0ef85d0283b39cb73c7@eventi-biellese
-DTSTAMP:20261211T062618Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Alla Biblioteca Umberto Eco due appuntamenti dedicati ai più piccoli per le festività natalizie
-DESCRIPTION:https://laprovinciadibiella.it/piemonte/alla-biblioteca-umberto-eco-due-appuntamenti-dedicati-ai-piu-piccoli-per-le-festivita-natalizie/ (fonte: La Provincia di Biella)
-URL:https://laprovinciadibiella.it/piemonte/alla-biblioteca-umberto-eco-due-appuntamenti-dedicati-ai-piu-piccoli-per-le-festivita-natalizie/
-END:VEVENT
-BEGIN:VEVENT
-UID:3ee53270cc9610f95b9424ae0e778920@eventi-biellese
-DTSTAMP:20261211T062618Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:Città Studi Biella è pronta a ospitare il Concerto di Natale
-DESCRIPTION:https://laprovinciadibiella.it/attualita/citta-studi-biella-e-pronta-a-ospitare-il-concerto-di-natale/ (fonte: La Provincia di Biella)
-URL:https://laprovinciadibiella.it/attualita/citta-studi-biella-e-pronta-a-ospitare-il-concerto-di-natale/
-END:VEVENT
-BEGIN:VEVENT
-UID:b05182ea5385dae4e29f93259a6e4c6a@eventi-biellese
-DTSTAMP:20261211T062618Z
-DTSTART;VALUE=DATE:20261211
-DTEND;VALUE=DATE:20261212
-SUMMARY:“CON IL CUORE CHE BATTE PER CHIAVAZZA”: Nel centro di Biella\, al Teatro Parrocchiale venerdì 11 dicembre\, sabato 12 e domenica 13 tre eventi teatrali in memoria di Luigino Neggia - SMS News Quotidiano
-DESCRIPTION:https://news.google.com/rss/articles/CBMiwAJBVV95cUxPSkpaX21fd2VuYjFsaXc0UG5Fd2ZOZG5DeThHWnJEelRrdFpmX0JNMnpiRWl0VTlqWHR3ZWdaaEF3VFVoSXlzdHRCUC1IcG1sNTFySl9odWlCc0VKdXdLTzVPTndwYWt1alJiQWVNdDJ0LWJET0htQTBOclV4UTduSV9YdWFPX043WkJ4bFlWV2NxR0pTSEc1S1JqbDMxMm92a25MeFNUNVUybFR2VUpQY2hZQmM5b2lSbzQzQS0tUGxvSFh1WEpIdnNfQzd2SXBKOFdPLXJLNjJaWGw5QzRfSmNLM0I5dElBa2YySDBIM2d3QkZxUGtaaGFJcjlDODQyUkwybFNIX1J5SWNNbDQ2OHcxUnRlOEtIWXJwWlM3RTR6dXZtSl9sMHFrRGg5UlF2OFdVbHJLNUQwNGZ3eU1rNg?oc=5 (fonte: "eventi Biella when:14d" - Google News)
-URL:https://news.google.com/rss/articles/CBMiwAJBVV95cUxPSkpaX21fd2VuYjFsaXc0UG5Fd2ZOZG5DeThHWnJEelRrdFpmX0JNMnpiRWl0VTlqWHR3ZWdaaEF3VFVoSXlzdHRCUC1IcG1sNTFySl9odWlCc0VKdXdLTzVPTndwYWt1alJiQWVNdDJ0LWJET0htQTBOclV4UTduSV9YdWFPX043WkJ4bFlWV2NxR0pTSEc1S1JqbDMxMm92a25MeFNUNVUybFR2VUpQY2hZQmM5b2lSbzQzQS0tUGxvSFh1WEpIdnNfQzd2SXBKOFdPLXJLNjJaWGw5QzRfSmNLM0I5dElBa2YySDBIM2d3QkZxUGtaaGFJcjlDODQyUkwybFNIX1J5SWNNbDQ2OHcxUnRlOEtIWXJwWlM3RTR6dXZtSl9sMHFrRGg5UlF2OFdVbHJLNUQwNGZ3eU1rNg?oc=5
-END:VEVENT
-BEGIN:VEVENT
 UID:363fdbc699b8c00f39564e2398a19543@eventi-biellese
-DTSTAMP:20261211T062618Z
+DTSTAMP:20261212T061639Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Spettacolo benefico della Carovana al teatro di Cossato
@@ -40,7 +13,7 @@ URL:https://laprovinciadibiella.it/attualita/spettacolo-benefico-della-carovana-
 END:VEVENT
 BEGIN:VEVENT
 UID:63dc722cae59068ba70d37d54ec9f696@eventi-biellese
-DTSTAMP:20261211T062618Z
+DTSTAMP:20261212T061639Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20261213
 SUMMARY:Il presepe degli animali a Vigliano e Ronco Biellese
@@ -49,7 +22,7 @@ URL:https://laprovinciadibiella.it/attualita/il-presepe-degli-animali-a-vigliano
 END:VEVENT
 BEGIN:VEVENT
 UID:eb2f7ee06e871ec20db965c510e444e6@eventi-biellese
-DTSTAMP:20261211T062618Z
+DTSTAMP:20261212T061639Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Il cuore di Chiavazza batte per la solidarietà: tre spettacoli in memoria di Luigino Neggia
@@ -58,7 +31,7 @@ URL:https://laprovinciadibiella.it/eventi-e-cultura/il-cuore-di-chiavazza-batte-
 END:VEVENT
 BEGIN:VEVENT
 UID:df4490bad71ec30fa911c2d199d8a373@eventi-biellese
-DTSTAMP:20261211T062618Z
+DTSTAMP:20261212T061639Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Sordevolo nel Biellese\, record di presenze al “Mercatino degli Angeli” 2026: 6\, 8 e 13 dicembre i prossimi appuntamenti FOTO - TargatoCN
@@ -67,7 +40,7 @@ URL:https://news.google.com/rss/articles/CBMigwJBVV95cUxQM1B4WnRBa2FvWUN6NWI3UWx
 END:VEVENT
 BEGIN:VEVENT
 UID:10003aa9ee161432cc983f85c33a87da@eventi-biellese
-DTSTAMP:20261211T062618Z
+DTSTAMP:20261212T061639Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Sordevolo nel Biellese \, record di presenze al “Mercatino degli Angeli” 2026: 6\, 8 e 13 dicembre i prossimi appuntamenti FOTO - Ossola - News
@@ -76,7 +49,7 @@ URL:https://news.google.com/rss/articles/CBMi-wFBVV95cUxNWmZtT2NwRzFiOUd6WnNYUWV
 END:VEVENT
 BEGIN:VEVENT
 UID:be51974a93532af8ea082e9ae8f7bb96@eventi-biellese
-DTSTAMP:20261211T062618Z
+DTSTAMP:20261212T061639Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Ponderano\, torna il torneo di scacchi: il 13 dicembre il 2° Winter Blitz al Salone Polivalente - Newsbiella.it
@@ -85,7 +58,7 @@ URL:https://news.google.com/rss/articles/CBMihgJBVV95cUxPbjl3MmR0QktMSzUwd0llb2F
 END:VEVENT
 BEGIN:VEVENT
 UID:29199a9b194c3c2db95794bbe1218ad3@eventi-biellese
-DTSTAMP:20261211T062618Z
+DTSTAMP:20261212T061639Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Il Mercatino degli Angeli conquista tutti
@@ -94,7 +67,7 @@ URL:https://laprovinciadibiella.it/attualita/il-mercatino-degli-angeli-conquista
 END:VEVENT
 BEGIN:VEVENT
 UID:8b4c6cd85faebfa0b7d4b21965dae674@eventi-biellese
-DTSTAMP:20261211T062618Z
+DTSTAMP:20261212T061639Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:“Carlo\, il santo con le sneakers”: spettacolo a Biella
@@ -103,7 +76,7 @@ URL:https://laprovinciadibiella.it/attualita/carlo-il-santo-con-le-sneakers-spet
 END:VEVENT
 BEGIN:VEVENT
 UID:012e28d66101f93e48f4adcc6b120a87@eventi-biellese
-DTSTAMP:20261211T062618Z
+DTSTAMP:20261212T061639Z
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
 SUMMARY:Sordevolo nel Biellese\, record di presenze al “Mercatino degli Angeli” 2026: 6\, 8 e 13 dicembre i prossimi appuntamenti FOTO - VareseNoi
@@ -111,8 +84,17 @@ DESCRIPTION:https://news.google.com/rss/articles/CBMiiAJBVV95cUxQay1tRl9sWVRtZ3J
 URL:https://news.google.com/rss/articles/CBMiiAJBVV95cUxQay1tRl9sWVRtZ3JUYzN1NkVFMmg3VkJWOGQ4bjNSc210WHdKeGZOYXJjMHltQUdmODVKbEJoYVVVdzlUaDItRFVCX0V2TjFER2N2aE9jY2x3N0k0X3RIckV5SnF0LUtBb3ZHejFpejVSaGgwSDR5clJCMjhLUk40NVhWN0ZCVWxWa1lIXzZsTTktQUI2TWRWcHBtM0xmNFFZcXlHQnN3OVlfb3E5VWo0eUxhbXdQeXA3WTE0TjBJY1huazQ4MDgxZHlEaGYtT2MwOURGb3UtWEtSMHR1bVEtT0RodnFjQUhWdEV5TEl6dWI1V0tYa3N4bzBUa2NZSVZvYXQ4Rjg4eEs?oc=5
 END:VEVENT
 BEGIN:VEVENT
+UID:98118094faffc6955b541fe94489b5ac@eventi-biellese
+DTSTAMP:20261212T061639Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Domenica il Mercatino degli angeli a Sordevolo
+DESCRIPTION:https://laprovinciadibiella.it/attualita/domenica-il-mercatino-degli-angeli-a-sordevolo/ (fonte: La Provincia di Biella)
+URL:https://laprovinciadibiella.it/attualita/domenica-il-mercatino-degli-angeli-a-sordevolo/
+END:VEVENT
+BEGIN:VEVENT
 UID:42751b002da4bcdb7c08d50131e693ab@eventi-biellese
-DTSTAMP:20261211T062618Z
+DTSTAMP:20261212T061639Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Al via la nuova edizione di Nuvolosa
@@ -121,7 +103,7 @@ URL:https://laprovinciadibiella.it/attualita/al-via-la-nuova-edizione-di-nuvolos
 END:VEVENT
 BEGIN:VEVENT
 UID:45c1d2f53044e2f8b87350a721b3bc70@eventi-biellese
-DTSTAMP:20261211T062618Z
+DTSTAMP:20261212T061639Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Diciotto misure cautelari a Torino: l’assalto a La Stampa alla prova della libertà di stampa
@@ -130,7 +112,7 @@ URL:https://laprovinciadibiella.it/idee-consigli/diciotto-misure-cautelari-torin
 END:VEVENT
 BEGIN:VEVENT
 UID:0068921488cf2e085be9360b76c0a496@eventi-biellese
-DTSTAMP:20261211T062618Z
+DTSTAMP:20261212T061639Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:A Biella una serata dedicata a Umberto Bossi
@@ -139,7 +121,7 @@ URL:https://laprovinciadibiella.it/politica/a-biella-una-serata-dedicata-a-umber
 END:VEVENT
 BEGIN:VEVENT
 UID:7dc0ec987a4ca7cd3c9c1a9b675f43ff@eventi-biellese
-DTSTAMP:20261211T062618Z
+DTSTAMP:20261212T061639Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271109
 SUMMARY:Tante cose da fare a Biella nel we del 4\, 5 e 6 e il 7 e l'8 novembre - Eventi e News
