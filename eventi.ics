@@ -4,7 +4,7 @@ PRODID:-//eventi-biellese//IT
 X-WR-CALNAME:Eventi Biellese
 BEGIN:VEVENT
 UID:73b2a138c06833f48997ecdb91260859@eventi-biellese
-DTSTAMP:20261218T052818Z
+DTSTAMP:20261219T052041Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Fossano\, sabato 19 dicembre torna il Concerto d’Inverno del Cai - TargatoCN
@@ -12,8 +12,17 @@ DESCRIPTION:https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOGdvNkJWUlBZUzN
 URL:https://news.google.com/rss/articles/CBMi4wFBVV95cUxNOGdvNkJWUlBZUzNuWmxZczlGTWlfVEU1bU1WamtYZEZfU2ZlRk9GTEw5NU5RUFpqWENONlVnWEJnXzJ3YkY5cUlwbWtHaUoyZW11bDNPLTh1QmV2Wlc3eDhfaWRhek9nanM5YmtNazA3V3pHMjA4S3Uwd0RjNWdob2d2QzZiejRiX3Y4UVNhUGlNT0s4cEF4bWU1TUFFWHYxTktaNW9rQ0w1aEN5Vl9rVHJVX2J5ZWZ1Q0FSUGRzUUN1YXVqenpNX3RaeVhlcFdKMGNveUZQOGp4S0o5b3pOcG83UQ?oc=5
 END:VEVENT
 BEGIN:VEVENT
+UID:ad6785f06c81a994e1e46a2ed633f026@eventi-biellese
+DTSTAMP:20261219T052041Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fossano\, sabato 19 dicembre torna il Concerto d’Inverno del Cai - TargatoCN
+DESCRIPTION:https://news.google.com/rss/articles/CBMizAFBVV95cUxOWE1OZDROQlpJVVJjay1TTFpZYjZreUdkS1RUZGEydzVGQ2NaLXNoQlR1MHFHQlk0a3ZVN2hUSVU2U0ZINmFmV0w3aW5leGJGRlZCNG9VOGE3U2NidWs1VFhzRmZGT1B0aVZyU2ZzaUJuUmtaUEk3V3VEaFZYaEw0LUdGTG10N0tuTFpydGJiOEZ1a1IydnVTZkk3VFgxZ3VwQXNZX1pVTXhpMVRPZDhFdUp5ci15XzB4WVdkSDRQeDUxRndMRTB6T3IzeWHSAcwBQVVfeXFMTlhNTmQ0TkJaSVVSY2stU0xaWWI2a3lHZEtUVGRhMnc1RkNjWi1zaEJUdTBxR0JZNGt2VTdoVElVNlNGSDZhZldMN2luZXhiRkZWQjRvVThhN1NjYnVrNVRYc0ZmRk9QdGlWclNmc2lCblJrWlBJN1d1RGhWWGhMNC1HRkxtdDdLbkxacnRiYjhGdWtSMnZ1U2ZJN1RYMWd1cEFzWV9aVU14aTFUT2Q4RXVKeXIteV8weFlXZEg0UHg1MUZ3TEUwek9yM3lh?oc=5 (fonte: "sagra OR concerto OR mostra Biella when:14d" - Google News)
+URL:https://news.google.com/rss/articles/CBMizAFBVV95cUxOWE1OZDROQlpJVVJjay1TTFpZYjZreUdkS1RUZGEydzVGQ2NaLXNoQlR1MHFHQlk0a3ZVN2hUSVU2U0ZINmFmV0w3aW5leGJGRlZCNG9VOGE3U2NidWs1VFhzRmZGT1B0aVZyU2ZzaUJuUmtaUEk3V3VEaFZYaEw0LUdGTG10N0tuTFpydGJiOEZ1a1IydnVTZkk3VFgxZ3VwQXNZX1pVTXhpMVRPZDhFdUp5ci15XzB4WVdkSDRQeDUxRndMRTB6T3IzeWHSAcwBQVVfeXFMTlhNTmQ0TkJaSVVSY2stU0xaWWI2a3lHZEtUVGRhMnc1RkNjWi1zaEJUdTBxR0JZNGt2VTdoVElVNlNGSDZhZldMN2luZXhiRkZWQjRvVThhN1NjYnVrNVRYc0ZmRk9QdGlWclNmc2lCblJrWlBJN1d1RGhWWGhMNC1HRkxtdDdLbkxacnRiYjhGdWtSMnZ1U2ZJN1RYMWd1cEFzWV9aVU14aTFUT2Q4RXVKeXIteV8weFlXZEg0UHg1MUZ3TEUwek9yM3lh?oc=5
+END:VEVENT
+BEGIN:VEVENT
 UID:00792e2144c16658e48d344bf4c8c8c4@eventi-biellese
-DTSTAMP:20261218T052818Z
+DTSTAMP:20261219T052041Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Presepe gigante di Marchetto: tutti gli eventi in programma
@@ -22,7 +31,7 @@ URL:https://laprovinciadibiella.it/attualita/presepe-gigante-di-marchetto-tutti-
 END:VEVENT
 BEGIN:VEVENT
 UID:d01651ba7736c1c81d64d2a208cc7129@eventi-biellese
-DTSTAMP:20261218T052818Z
+DTSTAMP:20261219T052041Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Bielmonte celebra i 50 anni del Parallelo di Natale
@@ -31,7 +40,7 @@ URL:https://laprovinciadibiella.it/attualita/bielmonte-celebra-i-50-anni-del-par
 END:VEVENT
 BEGIN:VEVENT
 UID:7a3eb49be9ba6291cda02d670e4d716c@eventi-biellese
-DTSTAMP:20261218T052818Z
+DTSTAMP:20261219T052041Z
 DTSTART;VALUE=DATE:20261220
 DTEND;VALUE=DATE:20261221
 SUMMARY:Sagre\, fiere ed eventi in Piemonte nel weekend del 19-20 dicembre 2026 - Gite Fuori Porta in Piemonte
@@ -40,7 +49,7 @@ URL:https://news.google.com/rss/articles/CBMirwFBVV95cUxPXzVia3NjZ3pBcFk5cDdkT0x
 END:VEVENT
 BEGIN:VEVENT
 UID:44784315038df46915bb737102c99526@eventi-biellese
-DTSTAMP:20261218T052818Z
+DTSTAMP:20261219T052041Z
 DTSTART;VALUE=DATE:20261221
 DTEND;VALUE=DATE:20261222
 SUMMARY:CONI Biella\, ecco tutti gli atleti e le società premiati il 21 dicembre - Eventi e News
@@ -48,8 +57,17 @@ DESCRIPTION:https://news.google.com/rss/articles/CBMimgFBVV95cUxNdDc5aFhkeHFWU2F
 URL:https://news.google.com/rss/articles/CBMimgFBVV95cUxNdDc5aFhkeHFWU2F3S1JwUjEtTEN5SEZ1NHpTWHFtc05OcjdFNFdzMEVFNXVUMHRwaXU1SU5QZUVackNTZG1zYkJ5ckdzQUxhUTV0eTE4NzJIRy1TRUJMRWlIVHI1QkJ1UWNKWUJnSy1oN1YzaGdxZUYyd0JTVXFidVVnQ2NUQTF5TUxMR1BaQ0dfUmFudEVlZmVR?oc=5
 END:VEVENT
 BEGIN:VEVENT
+UID:06dcd5ad9d91288c05bd2311ef618a56@eventi-biellese
+DTSTAMP:20261219T052041Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:Concerto di Santo Stefano a Montanaro: il 26 dicembre tornano a suonare le 2.500 canne dell'organo storico - Virgilio
+DESCRIPTION:https://news.google.com/rss/articles/CBMihAJBVV95cUxPZkk4VUZEaXQ0Yl9hNEdvdl9PX3Q5U0RjTTRrZ0JhcDdQU2hfQXVMTUhrbGlxVWNYUmFjYkp0MVlycTJxTHpPUHJWV1o3ZVphZ203dGxiRkg1QlFWZjRIYzQ1bWEzd1lwTDdNWVpRNVNtcWtpZTQwLV94dW9SVkRBVHVaSncyTGloZk1aaWR5cG9rYmpZQW4xRzRqSEdCTnEtWThMTjU1VzB0OVJ5RWtHODFTdGt4WDVkQnBjV1RPanpSWkZUQWJHSU5iTTJtQzVWbEg3VlZkeG1aUmJjcmNaejJ2M2Q5Zm5jS2ZoZUF4WVhMWHhLSEV0alRHUkJHbmRCd1NZX9IBigJBVV95cUxPWHhQdkFpb0FQRDZqcy1fVjJxcHFCY2ViakFVUlBBQzFzYTBCb0d2MEQ5WURHSHY4UEJxZ1hGb3ZMdTZlNlAtLW9zSUNjQk5nZC1zSzZadFRzOFgwdE9ZaVROT3ZlZVBsUUxfTnB2Vmt6SUZuNi1sTnlkWDV0cEMzUXV5N1VsVUNYX0NHX3VwMkxibm9uRWV3Rkt6aXFrQ29paHZyX0YweWt6bDhPWEpEZ2tpczZPMmhCMjF5WW5MMkxBck41S0VKaFUxM1NqbWVHUTM2ZzZuUTdPeElSQzhWa0FBclo3TDRiQlhKT2NqSFJOZm16NXRFdktZZlhXdmhBZGNmTjFkVk5xQQ?oc=5 (fonte: "sagra OR concerto OR mostra Biella when:14d" - Google News)
+URL:https://news.google.com/rss/articles/CBMihAJBVV95cUxPZkk4VUZEaXQ0Yl9hNEdvdl9PX3Q5U0RjTTRrZ0JhcDdQU2hfQXVMTUhrbGlxVWNYUmFjYkp0MVlycTJxTHpPUHJWV1o3ZVphZ203dGxiRkg1QlFWZjRIYzQ1bWEzd1lwTDdNWVpRNVNtcWtpZTQwLV94dW9SVkRBVHVaSncyTGloZk1aaWR5cG9rYmpZQW4xRzRqSEdCTnEtWThMTjU1VzB0OVJ5RWtHODFTdGt4WDVkQnBjV1RPanpSWkZUQWJHSU5iTTJtQzVWbEg3VlZkeG1aUmJjcmNaejJ2M2Q5Zm5jS2ZoZUF4WVhMWHhLSEV0alRHUkJHbmRCd1NZX9IBigJBVV95cUxPWHhQdkFpb0FQRDZqcy1fVjJxcHFCY2ViakFVUlBBQzFzYTBCb0d2MEQ5WURHSHY4UEJxZ1hGb3ZMdTZlNlAtLW9zSUNjQk5nZC1zSzZadFRzOFgwdE9ZaVROT3ZlZVBsUUxfTnB2Vmt6SUZuNi1sTnlkWDV0cEMzUXV5N1VsVUNYX0NHX3VwMkxibm9uRWV3Rkt6aXFrQ29paHZyX0YweWt6bDhPWEpEZ2tpczZPMmhCMjF5WW5MMkxBck41S0VKaFUxM1NqbWVHUTM2ZzZuUTdPeElSQzhWa0FBclo3TDRiQlhKT2NqSFJOZm16NXRFdktZZlhXdmhBZGNmTjFkVk5xQQ?oc=5
+END:VEVENT
+BEGIN:VEVENT
 UID:d96b91a6ca25a18fa6a99ed1a40fa7e3@eventi-biellese
-DTSTAMP:20261218T052818Z
+DTSTAMP:20261219T052041Z
 DTSTART;VALUE=DATE:20270109
 DTEND;VALUE=DATE:20270110
 SUMMARY:Biella\, sabato 9 gennaio le premiazioni del circuito di gare Trail Running TTC (“Trail Turismo Csen”) - Eventi Valsesia e Alto Piemonte
@@ -58,7 +76,7 @@ URL:https://news.google.com/rss/articles/CBMi0gFBVV95cUxQc21VRzRDZnN3cWVCc3AyYmo
 END:VEVENT
 BEGIN:VEVENT
 UID:42751b002da4bcdb7c08d50131e693ab@eventi-biellese
-DTSTAMP:20261218T052818Z
+DTSTAMP:20261219T052041Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:Al via la nuova edizione di Nuvolosa
@@ -67,7 +85,7 @@ URL:https://laprovinciadibiella.it/attualita/al-via-la-nuova-edizione-di-nuvolos
 END:VEVENT
 BEGIN:VEVENT
 UID:b455ef723790558ca44452dcdd174328@eventi-biellese
-DTSTAMP:20261218T052818Z
+DTSTAMP:20261219T052041Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:A Palazzo Lascaris la mostra dedicata al pittore iperrealista Luigi Benedicenti. Sarà visitabile fino al 14 febbraio.
@@ -76,7 +94,7 @@ URL:https://laprovinciadibiella.it/piemonte/a-palazzo-lascaris-la-mostra-dedicat
 END:VEVENT
 BEGIN:VEVENT
 UID:2997b306de8c8dcccb3705808a3af042@eventi-biellese
-DTSTAMP:20261218T052818Z
+DTSTAMP:20261219T052041Z
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
 SUMMARY:A Palazzo Lascaris la mostra dedicata al pittore iperrealista Luigi Benedicenti. Sarà visitabile fino al 14 febbraio. - La Provincia di Biella
@@ -85,7 +103,7 @@ URL:https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNnptR3NVN2xLdXVLQnZETDJ
 END:VEVENT
 BEGIN:VEVENT
 UID:45c1d2f53044e2f8b87350a721b3bc70@eventi-biellese
-DTSTAMP:20261218T052818Z
+DTSTAMP:20261219T052041Z
 DTSTART;VALUE=DATE:20270219
 DTEND;VALUE=DATE:20270220
 SUMMARY:Diciotto misure cautelari a Torino: l’assalto a La Stampa alla prova della libertà di stampa
@@ -94,7 +112,7 @@ URL:https://laprovinciadibiella.it/idee-consigli/diciotto-misure-cautelari-torin
 END:VEVENT
 BEGIN:VEVENT
 UID:078801ebcf844cb15282a05137f443b0@eventi-biellese
-DTSTAMP:20261218T052818Z
+DTSTAMP:20261219T052041Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:I Jalisse tornano a Sanremo dopo 30 anni: «Ma io avevo organizzato una vacanza»
@@ -103,7 +121,7 @@ URL:https://laprovinciadibiella.it/eventi-e-cultura/i-jalisse-tornano-a-sanremo-
 END:VEVENT
 BEGIN:VEVENT
 UID:0068921488cf2e085be9360b76c0a496@eventi-biellese
-DTSTAMP:20261218T052818Z
+DTSTAMP:20261219T052041Z
 DTSTART;VALUE=DATE:20270915
 DTEND;VALUE=DATE:20270916
 SUMMARY:A Biella una serata dedicata a Umberto Bossi
@@ -112,7 +130,7 @@ URL:https://laprovinciadibiella.it/politica/a-biella-una-serata-dedicata-a-umber
 END:VEVENT
 BEGIN:VEVENT
 UID:743f1424dc9d715e682f422a50f31aa7@eventi-biellese
-DTSTAMP:20261218T052818Z
+DTSTAMP:20261219T052041Z
 DTSTART;VALUE=DATE:20270918
 DTEND;VALUE=DATE:20270919
 SUMMARY:Expo Mebel Astana 2026 e la piattaforma B2B Globy
@@ -121,11 +139,20 @@ URL:https://laprovinciadibiella.it/idee-consigli/expo-mebel-astana-2026-piattafo
 END:VEVENT
 BEGIN:VEVENT
 UID:7dc0ec987a4ca7cd3c9c1a9b675f43ff@eventi-biellese
-DTSTAMP:20261218T052818Z
+DTSTAMP:20261219T052041Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271109
 SUMMARY:Tante cose da fare a Biella nel we del 4\, 5 e 6 e il 7 e l'8 novembre - Eventi e News
 DESCRIPTION:https://news.google.com/rss/articles/CBMilgFBVV95cUxPRFYxV1k3clc2dWUxYmFlcUlKVmFtNDRzd1lyNGtqSXlQQ0d5dXBlRjY5a3g2Mm5RcDZRcVZXcGt5TUdaN2Y4QjVMYUJLbTdrTmFBVWVTdGNRMHN2aWptN0ZPNlFEODU0WlFmeERKYm9wdWhQS0p3bzNOT015RjdseklaWUlLWDJGczFXS1ZOVEdocWdsblE?oc=5 (fonte: "eventi Biella when:14d" - Google News)
 URL:https://news.google.com/rss/articles/CBMilgFBVV95cUxPRFYxV1k3clc2dWUxYmFlcUlKVmFtNDRzd1lyNGtqSXlQQ0d5dXBlRjY5a3g2Mm5RcDZRcVZXcGt5TUdaN2Y4QjVMYUJLbTdrTmFBVWVTdGNRMHN2aWptN0ZPNlFEODU0WlFmeERKYm9wdWhQS0p3bzNOT015RjdseklaWUlLWDJGczFXS1ZOVEdocWdsblE?oc=5
+END:VEVENT
+BEGIN:VEVENT
+UID:b76cdae651961232b78c1b18092dd525@eventi-biellese
+DTSTAMP:20261219T052041Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:Perché i mercatini di Natale di Bolzano e Trento continuano a essere una meta di riferimento per il turismo invernale
+DESCRIPTION:https://laprovinciadibiella.it/idee-consigli/perche-i-mercatini-di-natale-di-bolzano-e-trento-continuano-a-essere-una-meta-di-riferimento-per-il-turismo-invernale/ (fonte: La Provincia di Biella)
+URL:https://laprovinciadibiella.it/idee-consigli/perche-i-mercatini-di-natale-di-bolzano-e-trento-continuano-a-essere-una-meta-di-riferimento-per-il-turismo-invernale/
 END:VEVENT
 END:VCALENDAR
